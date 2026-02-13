@@ -1,0 +1,153 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GERAL */
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 2px solid #222;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.navbar nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #fff;
+}
+
+/* HERO */
+.hero {
+  height: 420px;
+  background: url("https://images5.alphacoders.com/135/1357953.jpeg")
+    no-repeat center center / cover;
+  display: flex;
+  align-items: center;
+  padding-left: 40px;
+}
+
+.hero-content h2 {
+  font-size: 48px;
+  text-shadow: 2px 2px 10px #000;
+}
+
+.hero-content p {
+  margin-top: 10px;
+  font-size: 20px;
+  color: #ddd;
+}
+
+/* CATÁLOGO */
+.catalogo {
+  padding: 30px;
+}
+
+.catalogo h2 {
+  margin-bottom: 15px;
+  font-size: 26px;
+}
+
+/* BUSCA */
+#busca {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 18px;
+}
+
+/* ITEM */
+.item {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.item img {
+  width: 100%;
+  border-radius: 8px;
+  background: #111;
+}
+
+.item p {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+/* HOVER */
+.item:hover {
+  transform: scale(1.08);
+  z-index: 2;
+}
+
+/* LINKS COMO CARD */
+a.item {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* RODAPÉ */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  border-top: 2px solid #222;
+  margin-top: 40px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .hero {
+    height: 300px;
+    padding-left: 20px;
+  }
+
+  .hero-content h2 {
+    font-size: 32px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>MultiPlay | Início</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h1 class="logo">MultiPlay</h1>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="filmes.html">Filmes</a>
+    <a href="series.html">Séries</a>
+    <a href="canais.html">Canais</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h2>Filmes, Séries e Canais</h2>
+    <p>Tudo em um só lugar</p>
+  </div>
+</section>
+
+<!-- BUSCA -->
+<section class="catalogo">
+  <input
+    type="text"
+    id="busca"
+    placeholder="Pesquisar filmes, séries ou canais..."
+    onkeyup="buscar()"
+    style="width:100%;padding:12px;font-size:16px;border-radius:6px;border:none;margin-bottom:20px;"
+  >
+</section>
+
+<!-- DESTAQUES -->
+<section class="catalogo">
+  <h2>Destaques</h2>
+
+  <div class="grid">
+
+    <!-- FILMES -->
+    <div class="item" data-tipo="filme" data-nome="Deadpool Wolverine">
+      <img src="https://image.tmdb.org/t/p/w300/6o8ZISFWc1MU9s2ktwgFhZk8q5E.jpg">
+      <p>Deadpool & Wolverine</p>
+    </div>
+
+    <div class="item" data-tipo="filme" data-nome="Vingadores Ultimato">
+      <img src="https://image.tmdb.org/t/p/w300/evxtv4h0CFdELjBrRvsZC1J2H0N.jpg">
+      <p>Vingadores: Ultimato</p>
+    </div>
+
+    <!-- SÉRIES -->
+    <div class="item" data-tipo="serie" data-nome="Dragon Ball Z">
+      <img src="https://image.tmdb.org/t/p/w300/dBsDWUcdfbuZwglgyeeQ9ChRoS4.jpg">
+      <p>Dragon Ball Z</p>
+    </div>
+
+    <div class="item" data-tipo="serie" data-nome="Nanatsu no Taizai">
+      <img src="https://image.tmdb.org/t/p/w300/gK0YFQYx2S3G8H1cP3Xn0Z1R9yM.jpg">
+      <p>Nanatsu no Taizai</p>
+    </div>
+
+    <!-- CANAIS -->
+    <div class="item" data-tipo="canal" data-nome="TV Globo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/TV_Globo_logo_2021.svg">
+      <p>TV Globo</p>
+    </div>
+
+    <div class="item" data-tipo="canal" data-nome="SporTV">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/SporTV_logo_2021.svg">
+      <p>SporTV</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ATALHOS -->
+<section class="catalogo">
+  <h2>Explorar</h2>
+
+  <div class="grid">
+
+    <a href="filmes.html" class="item">
+      <img src="https://image.tmdb.org/t/p/w300/evxtv4h0CFdELjBrRvsZC1J2H0N.jpg">
+      <p>Ver Filmes</p>
+    </a>
+
+    <a href="series.html" class="item">
+      <img src="https://image.tmdb.org/t/p/w300/dBsDWUcdfbuZwglgyeeQ9ChRoS4.jpg">
+      <p>Ver Séries</p>
+    </a>
+
+    <a href="canais.html" class="item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/TV_Globo_logo_2021.svg">
+      <p>Ver Canais</p>
+    </a>
+
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+  <p>MultiPlay © 2026</p>
+  <p>Projeto educacional</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
